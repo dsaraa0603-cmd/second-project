@@ -524,138 +524,137 @@ header div p {
   }
 }
 
-  header {
-    justify-content: space-between;
-    align-items: center;
-  }
-  header div nav {
-    display: none;
-  }
-  header div p {
-    display: block;
-    margin: 0;
-    cursor: pointer;
-  }
+header {
+  justify-content: space-between;
+  align-items: center;
+}
+header div nav {
+  display: none;
+}
+header div p {
+  display: block;
+  margin: 0;
+  cursor: pointer;
+}
 
-  .second {
-    padding: 40px 24px;
-  }
-  .second h2 {
-    font-size: 28px;
-  }
-  .second span {
-    font-size: 14px;
-  }
-  .container {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
+.second {
+  padding: 40px 24px;
+}
+.second h2 {
+  font-size: 28px;
+}
+.second span {
+  font-size: 14px;
+}
+.container {
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
 
-  .third {
-    height: auto;
-    max-height: none;
-    padding: 40px 24px;
-  }
-  .third h1 {
-    font-size: 28px;
-  }
-  .third p {
-    margin: 0;
-    font-size: 16px;
-    max-width: 100%;
-  }
-  .container1 {
-    flex-direction: column;
-    gap: 16px;
-  }
-  .container1 svg {
-    transform: rotate(90deg);
-  }
+.third {
+  height: auto;
+  max-height: none;
+  padding: 40px 24px;
+}
+.third h1 {
+  font-size: 28px;
+}
+.third p {
+  margin: 0;
+  font-size: 16px;
+  max-width: 100%;
+}
+.container1 {
+  flex-direction: column;
+  gap: 16px;
+}
+.container1 svg {
+  transform: rotate(90deg);
+}
 
-  .fourth {
-    padding: 60px 24px;
-    gap: 60px;
-  }
-  .fourth > div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-    width: 100%;
-    text-align: center;
-  }
-  /* Эхний блок дээр зургийг нь дээд талд нь гаргана */
-  .fourth > div:first-child > div:last-child {
-    order: -1;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-  .fourth > div:last-child > div:first-child {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-  .fourth > div > div:first-child,
-  .fourth > div > div:last-child {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    max-width: 100%;
-    width: 100%;
-    gap: 16px;
-    margin-left: 0 !important;
-  }
-  .fourth > div img {
-    width: 100%;
-    max-width: 335px;
-    height: auto;
-    margin: 0 auto;
-    display: block;
-  }
-  .fourth > div h1 {
-    font-size: 32px;
-  }
-  .fourth > div button {
-    width: 100%;
-    max-width: 335px;
-    margin: 12px auto 0;
-  }
-  .fifth-header h2 {
-    font-size: 32px;
-  }
-  .logos-wrapper {
-    flex-direction: column;
-    gap: 16px;
-  }
-  .logo-col {
-    gap: 16px;
-  }
+.fourth {
+  padding: 60px 24px;
+  gap: 60px;
+}
+.fourth > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  text-align: center;
+}
+/* Эхний блок дээр зургийг нь дээд талд нь гаргана */
+.fourth > div:first-child > div:last-child {
+  order: -1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.fourth > div:last-child > div:first-child {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.fourth > div > div:first-child,
+.fourth > div > div:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  width: 100%;
+  gap: 16px;
+  margin-left: 0 !important;
+}
+.fourth > div img {
+  width: 100%;
+  max-width: 335px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+.fourth > div h1 {
+  font-size: 32px;
+}
+.fourth > div button {
+  width: 100%;
+  max-width: 335px;
+  margin: 12px auto 0;
+}
+.fifth-header h2 {
+  font-size: 32px;
+}
+.logos-wrapper {
+  flex-direction: column;
+  gap: 16px;
+}
+.logo-col {
+  gap: 16px;
+}
 
-  .sixth {
-    padding: 60px 24px;
-  }
-  .sixth h2 {
-    font-size: 32px;
-  }
-  .sixth button {
-    width: 160px;
-    height: 52px;
-    font-size: 16px;
-  }
+.sixth {
+  padding: 60px 24px;
+}
+.sixth h2 {
+  font-size: 32px;
+}
+.sixth button {
+  width: 160px;
+  height: 52px;
+  font-size: 16px;
+}
 
-  .seventh {
-    padding: 50px 24px 30px;
-  }
-  .footer-top {
-    display: flex;
-    flex-direction: column;
-    gap: 32px;
-  }
-  .footer-bottom {
-    margin-top: 50px;
-    flex-direction: column-reverse;
-    align-items: flex-start;
-    gap: 24px;
-  }
+.seventh {
+  padding: 50px 24px 30px;
+}
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.footer-bottom {
+  margin-top: 50px;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 24px;
 }
