@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 .first {
   background-image: url("herozurag.png");
   background-size: cover;
@@ -10,11 +11,13 @@
   min-height: 90vh;
   padding: 20px 80px;
 }
+
 header {
   display: flex;
   justify-content: end;
   gap: 40px;
 }
+
 header div {
   display: flex;
   justify-content: end;
@@ -22,12 +25,14 @@ header div {
   gap: 40px;
   font-size: 14px;
   font-weight: 700;
-  font-family: Manrope;
+  font-family: "Manrope", sans-serif;
   color: black;
 }
+
 header div p {
   display: none;
 }
+
 .ungut {
   height: 40px;
   width: 91px;
@@ -37,21 +42,24 @@ header div p {
   background-color: #f84646;
   color: white;
 }
+
 .first h1 {
   font-size: 64px;
   font-weight: 800;
-  font-family: Manrope;
+  font-family: "Manrope", sans-serif;
   color: black;
   margin-top: 100px;
 }
+
 .first p {
   font-size: 20px;
   font-weight: 400;
-  font-family: Manrope;
+  font-family: "Manrope", sans-serif;
   color: black;
   letter-spacing: 0.2px;
   margin-top: 20px;
 }
+
 .mail {
   display: flex;
   align-items: center;
@@ -65,6 +73,7 @@ header div p {
   justify-content: space-between;
   margin-top: 30px;
 }
+
 .mail input {
   height: 40px;
   width: 178px;
@@ -74,6 +83,7 @@ header div p {
   background-color: white;
   font-size: 16px;
 }
+
 .mail button {
   height: 61px;
   width: 136px;
@@ -83,6 +93,7 @@ header div p {
   color: white;
   margin-right: 10px;
 }
+
 .second {
   background-image: url("second.png");
   background-size: cover;
@@ -139,20 +150,21 @@ header div p {
 
 .container div p {
   font-size: 24px;
-  font-family: "Manrope";
+  font-family: "Manrope", sans-serif;
   font-weight: 800;
   color: black;
 }
 
 .container div nav {
   font-size: 18px;
-  font-family: "Manrope";
+  font-family: "Manrope", sans-serif;
   font-weight: 400;
   line-height: 1.4;
   color: #18191f;
   max-width: 298px;
   letter-spacing: 0.2px;
 }
+
 .third {
   position: relative;
   background-color: #f84646;
@@ -178,12 +190,14 @@ header div p {
   mix-blend-mode: lighten;
   z-index: -1;
 }
+
 .third h1 {
   font-size: 36px;
   font-weight: 800;
   color: white;
   text-align: center;
 }
+
 .third p {
   font-size: 18px;
   font-weight: 400;
@@ -194,6 +208,7 @@ header div p {
   max-width: 185px;
   margin-top: 20px;
 }
+
 .container1 {
   display: flex;
   justify-content: space-between;
@@ -203,6 +218,7 @@ header div p {
   max-width: 1153px;
   margin-top: 40px;
 }
+
 .fourth {
   background-image: url("fourth.png");
   background-size: cover;
@@ -267,6 +283,7 @@ header div p {
   cursor: pointer;
   margin-top: 12px;
 }
+
 .fifth {
   background-color: #f4f5f7;
   padding: 50px 20px;
@@ -334,6 +351,7 @@ header div p {
   font-weight: 600;
   gap: 8px;
 }
+
 .sixth {
   background-color: #ffffff;
   padding: 120px 24px;
@@ -409,6 +427,7 @@ header div p {
   color: #ffffff;
   cursor: pointer;
 }
+
 .footer-top p.footer-title {
   font-weight: 700;
   margin-bottom: 4px;
@@ -462,11 +481,9 @@ header div p {
     font-size: 48px;
     font-weight: 700;
   }
-
   .fourth > div span {
     font-size: 14px;
   }
-
   .fourth > div button {
     width: 160px;
     height: 48px;
@@ -481,12 +498,12 @@ header div p {
   }
   .seventh {
     padding: 60px 50px 30px;
-    font-family: "Manrope", sans-serif;
   }
   .footer-bottom {
     margin: 80px auto 0;
   }
 }
+
 @media (max-width: 950px) {
   .first {
     padding: 20px 32px;
@@ -522,139 +539,139 @@ header div p {
     margin-right: 6px;
     border-radius: 6px;
   }
+  header {
+    justify-content: space-between;
+    align-items: center;
+  }
+  header div nav {
+    display: none;
+  }
+  header div p {
+    display: block;
+    margin: 0;
+    cursor: pointer;
+  }
+  .second {
+    padding: 40px 24px;
+  }
+  .second h2 {
+    font-size: 28px;
+  }
+  .second span {
+    font-size: 14px;
+  }
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 24px;
+  }
+  .third {
+    height: auto;
+    max-height: none;
+    padding: 40px 24px;
+  }
+  .third h1 {
+    font-size: 28px;
+  }
+  .third p {
+    margin: 0;
+    font-size: 16px;
+    max-width: 100%;
+  }
+  .container1 {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .container1 svg {
+    transform: rotate(90deg);
+  }
+  .fourth {
+    padding: 60px 24px;
+    gap: 60px;
+  }
+  .fourth > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    text-align: center;
+  }
+  .fourth > div:first-child > div:last-child {
+    order: -1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .fourth > div:last-child > div:first-child {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .fourth > div > div:first-child,
+  .fourth > div > div:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    width: 100%;
+    gap: 16px;
+    margin-left: 0 !important;
+  }
+  .fourth > div img {
+    width: 100%;
+    max-width: 335px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+  .fourth > div h1 {
+    font-size: 32px;
+  }
+  .fourth > div button {
+    width: 100%;
+    max-width: 335px;
+    margin: 12px auto 0;
+  }
+  .fifth-header h2 {
+    font-size: 32px;
+  }
+  .logos-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .logo-col {
+    gap: 16px;
+  }
+  .sixth {
+    padding: 60px 24px;
+  }
+  .sixth h2 {
+    font-size: 32px;
+  }
+  .sixth button {
+    width: 160px;
+    height: 52px;
+    font-size: 16px;
+  }
+  .seventh {
+    padding: 50px 24px 30px;
+  }
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .footer-bottom {
+    margin-top: 50px;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 24px;
+  }
 }
 
-header {
-  justify-content: space-between;
-  align-items: center;
-}
-header div nav {
-  display: none;
-}
-header div p {
-  display: block;
-  margin: 0;
-  cursor: pointer;
-}
-
-.second {
-  padding: 40px 24px;
-}
-.second h2 {
-  font-size: 28px;
-}
-.second span {
-  font-size: 14px;
-}
-.container {
-  grid-template-columns: 1fr;
-  gap: 40px;
-}
-
-.third {
-  height: auto;
-  max-height: none;
-  padding: 40px 24px;
-}
-.third h1 {
-  font-size: 28px;
-}
-.third p {
-  margin: 0;
-  font-size: 16px;
-  max-width: 100%;
-}
-.container1 {
-  flex-direction: column;
-  gap: 16px;
-}
-.container1 svg {
-  transform: rotate(90deg);
-}
-
-.fourth {
-  padding: 60px 24px;
-  gap: 60px;
-}
-.fourth > div {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 24px;
-  width: 100%;
-  text-align: center;
-}
-/* Эхний блок дээр зургийг нь дээд талд нь гаргана */
-.fourth > div:first-child > div:last-child {
-  order: -1;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-.fourth > div:last-child > div:first-child {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-.fourth > div > div:first-child,
-.fourth > div > div:last-child {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  max-width: 100%;
-  width: 100%;
-  gap: 16px;
-  margin-left: 0 !important;
-}
-.fourth > div img {
-  width: 100%;
-  max-width: 335px;
-  height: auto;
-  margin: 0 auto;
-  display: block;
-}
-.fourth > div h1 {
-  font-size: 32px;
-}
-.fourth > div button {
-  width: 100%;
-  max-width: 335px;
-  margin: 12px auto 0;
-}
-.fifth-header h2 {
-  font-size: 32px;
-}
-.logos-wrapper {
-  flex-direction: column;
-  gap: 16px;
-}
-.logo-col {
-  gap: 16px;
-}
-
-.sixth {
-  padding: 60px 24px;
-}
-.sixth h2 {
-  font-size: 32px;
-}
-.sixth button {
-  width: 160px;
-  height: 52px;
-  font-size: 16px;
-}
-
-.seventh {
-  padding: 50px 24px 30px;
-}
-.footer-top {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-}
-.footer-bottom {
-  margin-top: 50px;
-  flex-direction: column-reverse;
-  align-items: flex-start;
-  gap: 24px;
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
 }
